@@ -1,0 +1,20 @@
+BINOMIAL probabilidad de que un elemento cumpla determinada condición 
+
+n       x         n-x
+x * p  *  1-p 
+
+POISSON número o cantidad de llegadas a un lugar
+          -m          x
+euler       *   m
+______
+            x!
+
+NEGATIVA tiempo que tarda en llegar algo, un sistema en caerse
+       - Λ * x
+1-e
+
+NORMAL distribución n(media, O/desvío)
+
+x - m
+--------
+   o

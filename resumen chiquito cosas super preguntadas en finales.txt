@@ -1,0 +1,46 @@
+Medidas de Tendencia Central:
+
+Las medidas de tendencia central son estadísticas que representan el centro de una distribución de datos. Las más utilizadas son:
+
+Media aritmética (promedio):
+Suma de todos los valores dividida por el número total de valores.
+Fórmula: μ = (Σx)/n
+
+Mediana:
+Valor que divide a un conjunto de datos en dos partes iguales; 50% de los datos están por debajo y 50% por encima.
+Fórmula: Ordena los datos y encuentra el valor medio.
+
+Moda:
+Valor que aparece con más frecuencia en un conjunto de datos.
+Se utilizan para resumir y entender la distribución de un conjunto de datos.
+
+Medidas de Dispersión:
+Las medidas de dispersión muestran la dispersión o variabilidad de un conjunto de datos.
+
+Rango: Diferencia entre el valor más grande y el más pequeño.
+Fórmula: Rango = Max - Min
+
+Varianza: Media de las diferencias al cuadrado entre cada dato y la media.
+Fórmula: Varianza = Σ(x - μ)^2/n
+
+Desviación Estándar: Raíz cuadrada de la varianza.
+Fórmula: Desviación Estándar = √Varianza
+
+Unidades: Mismas unidades que los datos originales.
+
+Probabilidad de que ocurran a la vez dos o más sucesos independientes:
+-Si A, B, C son sucesos independientes:
+P(AnBnC) = P(A) * P(B) * P(C)
+
+Probabilidad de que ocurran al menos dos (o tres) sucesos compatibles:
+-Si A, B, C son sucesos compatibles:
+P(A ∪ B ∪ C) = P(A) + P(B) + P(C) - P(A ∩ B) - P(A ∩ C) - P(B ∩ C) + P(A ∩ B ∩ C)
+
+Probabilidad de que ocurran al menos dos (o tres) sucesos independientes:
+-Si A, B, C son sucesos independientes:
+P(A ∪ B ∪ C) = 1 - [P(A') * P(B') * P(C')]
+
+Probabilidad de que ocurran al menos dos (o tres) sucesos incompatibles:
+-Si A, B, C son sucesos incompatibles:
+P(A ∪ B ∪ C) = P(A) + P(B) + P(C)
+Recuerda que sucesos incompatibles no pueden ocurrir al mismo tiempo.
